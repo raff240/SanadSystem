@@ -1,0 +1,42 @@
+@model SanadSystem.Models.Volunteer
+
+@{
+    ViewData["Title"] = "حذف المتطوع";
+}
+
+<h1>حذف المتطوع</h1>
+
+<h3>هل أنت متأكد أنك تريد حذف هذا المتطوع؟</h3>
+<div>
+    <h4>المتطوع</h4>
+    <hr />
+    <dl class="row">
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.Name)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.Name)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.Email)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.Email)
+        </dd>
+    </dl>
+    
+    <form asp-action="Delete">
+    <input type="hidden" asp-for="Id" />
+    
+
+    <button type="submit" class="btn btn-danger" title="حذف">
+        <i class="bi bi-trash"></i>
+    </button> 
+    
+    | 
+  
+    <a asp-action="Index" class="btn btn-secondary" title="العودة للقائمة">
+        <i class="bi bi-arrow-left-circle"></i>
+    </a>
+</form>
+</div>

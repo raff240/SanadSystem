@@ -1,0 +1,24 @@
+﻿@model ErrorViewModel
+@{
+    ViewData["Title"] = "خطأ";
+}
+
+<div class="text-center" dir="rtl">
+    <h1 class="text-danger">حدث خطأ.</h1>
+    <h2 class="text-danger">عذراً، حدث خطأ أثناء معالجة طلبك.</h2>
+
+    @if (Model.ShowRequestId)
+    {
+        <p>
+            <strong>رقم الطلب:</strong> <code>@Model.RequestId</code>
+        </p>
+    }
+
+    <h3>وضع التطوير</h3>
+    <p>
+        تفعيل <strong>وضع التطوير</strong> قد يعرض معلومات أكثر تفصيلاً عن الخطأ الذي حدث.
+    </p>
+    <p>
+        <strong>لا ينبغي تفعيل وضع التطوير في بيئات الإنتاج (Deployed applications).</strong>
+    </p>
+</div>
